@@ -245,7 +245,7 @@
                 <i class="fas fa-credit-card"></i> Lakukan Pembayaran
             </a>
 
-            <a href="https://wa.me/6281234567890?text=Apakah%20produk%20{{ urlencode($product->nama_product) }}%20masih%20ada?" 
+            <a href="https://wa.me/62895405302700?text=Apakah%20produk%20{{ urlencode($product->nama_product) }}%20masih%20ada?" 
    target="_blank" 
    class="btn-wa" 
    style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #25D366, #128C7E); color: white; border: none; padding: 14px 30px; border-radius: 12px; font-weight: 700; font-size: 1rem; transition: all 0.3s ease; text-decoration: none; margin-top: 10px;">
