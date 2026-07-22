@@ -10,13 +10,13 @@
     }
 
     .hero-poster {
-        background: linear-gradient(135deg, rgba(255, 0, 0, 0.1), rgba(255, 0, 0, 0.05));
+        background: #2a2a2a;
         border-radius: 20px;
-        padding: 60px 40px;
-        border: 1px solid rgba(255, 0, 0, 0.2);
+        padding: 50px 40px;
+        border: 1px solid rgba(255, 0, 0, 0.15);
         position: relative;
         overflow: hidden;
-        margin-bottom: 50px;
+        margin-bottom: 40px;
     }
 
     .hero-poster::before {
@@ -24,27 +24,28 @@
         position: absolute;
         top: -50%;
         right: -20%;
-        width: 500px;
-        height: 500px;
-        background: radial-gradient(circle, rgba(255, 0, 0, 0.1) 0%, transparent 70%);
+        width: 400px;
+        height: 400px;
+        background: radial-gradient(circle, rgba(255, 0, 0, 0.05) 0%, transparent 70%);
         border-radius: 50%;
     }
 
     .hero-poster h1 {
-        font-size: 4rem;
+        font-size: 3.5rem;
         font-weight: 800;
-        background: linear-gradient(135deg, #ffffff, #ff4444);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
+        color: #ffffff;
         margin-bottom: 20px;
         position: relative;
         z-index: 1;
     }
 
+    .hero-poster h1 span {
+        color: #ff0000;
+    }
+
     .hero-poster p {
-        font-size: 1.2rem;
-        color: #cccccc;
+        font-size: 1.1rem;
+        color: #bbbbbb;
         max-width: 600px;
         position: relative;
         z-index: 1;
@@ -54,52 +55,53 @@
     .info-grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 30px;
+        gap: 25px;
         margin-top: 30px;
     }
 
     .info-card {
-        background: rgba(255, 255, 255, 0.03);
-        border: 1px solid rgba(255, 0, 0, 0.15);
+        background: #2a2a2a;
+        border: 1px solid rgba(255, 0, 0, 0.1);
         border-radius: 15px;
-        padding: 30px 25px;
+        padding: 25px 20px;
         transition: all 0.3s ease;
     }
 
     .info-card:hover {
         transform: translateY(-5px);
-        background: rgba(255, 255, 255, 0.05);
-        border-color: rgba(255, 0, 0, 0.3);
-        box-shadow: 0 10px 40px rgba(255, 0, 0, 0.1);
+        border-color: rgba(255, 0, 0, 0.25);
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
     }
 
     .info-card .icon {
-        font-size: 2.5rem;
+        font-size: 2.2rem;
         color: #ff0000;
-        margin-bottom: 15px;
+        margin-bottom: 12px;
     }
 
     .info-card h3 {
-        font-size: 1.3rem;
+        font-size: 1.1rem;
         font-weight: 600;
-        margin-bottom: 10px;
+        margin-bottom: 8px;
+        color: #ffffff;
     }
 
     .info-card p {
         color: #999999;
-        font-size: 0.95rem;
+        font-size: 0.9rem;
         line-height: 1.6;
+        margin: 0;
     }
 
     .stats-section {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
         gap: 20px;
-        margin-top: 40px;
-        padding: 30px;
-        background: rgba(255, 0, 0, 0.05);
+        margin-top: 35px;
+        padding: 25px;
+        background: #2a2a2a;
         border-radius: 15px;
-        border: 1px solid rgba(255, 0, 0, 0.1);
+        border: 1px solid rgba(255, 0, 0, 0.08);
     }
 
     .stat-item {
@@ -107,7 +109,7 @@
     }
 
     .stat-number {
-        font-size: 2.5rem;
+        font-size: 2.2rem;
         font-weight: 700;
         color: #ff0000;
         display: block;
@@ -115,108 +117,75 @@
 
     .stat-label {
         color: #888888;
-        font-size: 0.9rem;
+        font-size: 0.85rem;
         text-transform: uppercase;
-        letter-spacing: 1px;
+        letter-spacing: 0.5px;
     }
 
     .badge-custom {
         background: linear-gradient(135deg, #ff0000, #cc0000);
-        padding: 10px 25px;
-        border-radius: 30px;
+        padding: 8px 22px;
+        border-radius: 25px;
         display: inline-block;
         color: white;
         font-weight: 600;
+        font-size: 0.9rem;
     }
 
     @media (max-width: 768px) {
-        .hero-poster h1 {
-            font-size: 2.5rem;
-        }
         .hero-poster {
-            padding: 30px 20px;
+            padding: 30px 20px !important;
+            margin-bottom: 30px !important;
+        }
+        .hero-poster h1 {
+            font-size: 2.2rem !important;
+        }
+        .hero-poster p {
+            font-size: 0.95rem !important;
+        }
+        .info-grid {
+            grid-template-columns: 1fr 1fr !important;
+            gap: 15px !important;
+        }
+        .info-card {
+            padding: 18px 15px !important;
+        }
+        .info-card .icon {
+            font-size: 1.8rem !important;
+        }
+        .info-card h3 {
+            font-size: 0.95rem !important;
+        }
+        .stats-section {
+            grid-template-columns: 1fr 1fr !important;
+            padding: 20px !important;
+            gap: 15px !important;
+        }
+        .stat-number {
+            font-size: 1.8rem !important;
         }
     }
-    /* ========== RESPONSIVE HOME ========== */
-@media (max-width: 768px) {
-    .hero-poster {
-        padding: 30px 20px !important;
-        margin-bottom: 30px !important;
-    }
 
-    .hero-poster h1 {
-        font-size: 2rem !important;
+    @media (max-width: 480px) {
+        .hero-poster h1 {
+            font-size: 1.6rem !important;
+        }
+        .info-grid {
+            grid-template-columns: 1fr !important;
+        }
+        .stats-section {
+            grid-template-columns: 1fr 1fr !important;
+            gap: 10px !important;
+        }
+        .stat-number {
+            font-size: 1.4rem !important;
+        }
     }
-
-    .hero-poster p {
-        font-size: 0.95rem !important;
-    }
-
-    .info-grid {
-        grid-template-columns: 1fr 1fr !important;
-        gap: 15px !important;
-    }
-
-    .info-card {
-        padding: 20px 15px !important;
-    }
-
-    .info-card .icon {
-        font-size: 1.8rem !important;
-    }
-
-    .info-card h3 {
-        font-size: 1rem !important;
-    }
-
-    .info-card p {
-        font-size: 0.85rem !important;
-    }
-
-    .stats-section {
-        grid-template-columns: 1fr 1fr !important;
-        padding: 20px !important;
-        gap: 15px !important;
-    }
-
-    .stat-number {
-        font-size: 1.8rem !important;
-    }
-
-    .stat-label {
-        font-size: 0.75rem !important;
-    }
-
-    .badge-custom {
-        font-size: 0.85rem !important;
-        padding: 8px 18px !important;
-    }
-}
-
-@media (max-width: 480px) {
-    .hero-poster h1 {
-        font-size: 1.5rem !important;
-    }
-
-    .info-grid {
-        grid-template-columns: 1fr !important;
-    }
-
-    .stats-section {
-        grid-template-columns: 1fr 1fr !important;
-        gap: 10px !important;
-    }
-
-    .stat-number {
-        font-size: 1.4rem !important;
-    }
-}
 </style>
 
 <div class="hero-section">
-    <!-- Poster Section -->
     <div class="hero-poster glow-effect">
-        <h1>XILAKS STORE</h1>
+        <h1>XILAKS <span>STORE</span></h1>
         <p>
             Selamat datang di XILAKS STORE - Platform digital terpercaya untuk 
             kebutuhan produk premium Anda. Kami menghadirkan pengalaman belanja 
@@ -229,7 +198,6 @@
         </div>
     </div>
 
-    <!-- Info Grid -->
     <div class="info-grid">
         <div class="info-card">
             <div class="icon"><i class="fas fa-shield-alt"></i></div>
@@ -253,7 +221,6 @@
         </div>
     </div>
 
-    <!-- Statistics -->
     <div class="stats-section">
         <div class="stat-item">
             <span class="stat-number">100+</span>

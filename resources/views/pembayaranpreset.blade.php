@@ -219,10 +219,7 @@
     </div>
 
     <div class="qris-container">
-        <div class="qris-placeholder">
-            <i class="fas fa-qrcode"></i>
-            <span>QRIS Code</span>
-        </div>
+        <img src="{{ asset('images/qris.png') }}" alt="QRIS" style="max-width: 250px; height: auto; border-radius: 10px;">
     </div>
 
     <a href="https://wa.me/6281234567890?text=Saya%20sudah%20bayar%20untuk%20preset%3A%20{{ urlencode($preset->nama_preset) }}%20dengan%20total%20Rp%20{{ number_format($preset->harga, 0, ',', '.') }}" 
